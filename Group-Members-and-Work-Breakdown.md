@@ -1,7 +1,5 @@
 ## Group Members and Work Breakdown
 
-Weekend: Completed MERN Twitter, started basic backend.
-
 ### 11/18:
 * Complete user authorization (backend and frontend)
 * Design React Components - Kelly and YJ
